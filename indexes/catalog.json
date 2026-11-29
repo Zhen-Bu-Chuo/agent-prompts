@@ -52,7 +52,7 @@
     },
     {
       "agent": "claude-code",
-      "commit": "102fafb0953d90cff472b438e443485e7d131d36",
+      "commit": "759cfeab46a8404483fde849b642c5673c673d76",
       "prompts": 0,
       "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
       "ref": "main",
@@ -228,7 +228,7 @@
     },
     {
       "agent": "cline",
-      "commit": "cbc7d1419a74464c622117a740fdfe87a5e0a7b2",
+      "commit": "d92f9393acec3f7f6d8b2bdf59f2c7e1d23ccb87",
       "prompts": 2,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -268,7 +268,7 @@
     },
     {
       "agent": "codex",
-      "commit": "065e18b04021008e2e7d504db8dc50275f589f73",
+      "commit": "8b2a4a40a9fd10b7371ceaaf4d9b3d2cdcdef4df",
       "prompts": 168,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -368,7 +368,7 @@
     },
     {
       "agent": "cognee",
-      "commit": "dbc515bdcde72691c1880978407ac1e5829bbc25",
+      "commit": "f63e43e4bc7df671ed3ca32a3dc4cdec616fb805",
       "prompts": 78,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -688,7 +688,7 @@
     },
     {
       "agent": "hermes",
-      "commit": "29bbd2d97b8e5bcda44d7e02ee2239a93afd5e58",
+      "commit": "bcda26ea60cd839f4f149e0d82b85ac669ec0da5",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -768,7 +768,7 @@
     },
     {
       "agent": "kilocode",
-      "commit": "e7ab222e8b5f065d7259568db11261080781c667",
+      "commit": "321967b6874004ce00a84959c80995a66d9c9c9e",
       "prompts": 0,
       "reason": "已核对稳定版本中 core 的 prompt.ts 仅导出上游 schema，instruction-context.ts 仅定义上下文数据结构；当前仓库未找到可归属于 Kilo 的静态模型提示词模板，因此只记录版本、提交与来源。",
       "ref": "main",
@@ -844,7 +844,7 @@
     },
     {
       "agent": "letta-code",
-      "commit": "52a3bb3bc1999a2fd0f06b1dc2e4b0d94a925c21",
+      "commit": "1483609d948e1de7de0f38e56113d6452e7d20ca",
       "prompts": 10,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1094,7 +1094,7 @@
     },
     {
       "agent": "opencode",
-      "commit": "eeeeaa0db3c18567bccbd2fca68b9cc6fe6227ee",
+      "commit": "4679fea038c4cd972c27a8b50dc8dcdb5e274aa1",
       "prompts": 7,
       "ref": "dev",
       "ref_kind": "default-branch",
@@ -1184,7 +1184,7 @@
     },
     {
       "agent": "openevolve",
-      "commit": "abcc881d49543ccd7cdfdc669429d26ddac5e1c7",
+      "commit": "01cb16ad23d40de836f58ecaf9283318bd4d52c6",
       "prompts": 13,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1214,7 +1214,7 @@
     },
     {
       "agent": "openhands",
-      "commit": "cf8158bc25f5552c50ad131a5f0ce2dbc297789b",
+      "commit": "68104e784183c292b517922c2c1ffdbcfe3097f7",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1344,7 +1344,7 @@
     },
     {
       "agent": "pi",
-      "commit": "2126569de40d5595dd3f41f7af126001f04c1de0",
+      "commit": "b9aae35961ad04dac4eba04fd64e66678efe9d12",
       "prompts": 1,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1424,7 +1424,7 @@
     },
     {
       "agent": "qwen-code",
-      "commit": "c2a77d3f82fd4709366066a2f7e4f5e44b36f5e5",
+      "commit": "32d21037845a3dca1a038ab4e70c60975f0444ba",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
