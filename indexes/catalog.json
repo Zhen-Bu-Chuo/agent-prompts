@@ -52,7 +52,7 @@
     },
     {
       "agent": "claude-code",
-      "commit": "759cfeab46a8404483fde849b642c5673c673d76",
+      "commit": "4bac1f5489fbef3c7c769d55e16cce2ea06d9e3c",
       "prompts": 0,
       "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
       "ref": "main",
@@ -268,7 +268,7 @@
     },
     {
       "agent": "codex",
-      "commit": "8b2a4a40a9fd10b7371ceaaf4d9b3d2cdcdef4df",
+      "commit": "39e7013b3fe7639f6f64e5dd3c0f9ed16729dc4c",
       "prompts": 168,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -688,7 +688,7 @@
     },
     {
       "agent": "hermes",
-      "commit": "bcda26ea60cd839f4f149e0d82b85ac669ec0da5",
+      "commit": "cb4c3f9aa9f1f99314abd6b540c20edf8d64214c",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -768,7 +768,7 @@
     },
     {
       "agent": "kilocode",
-      "commit": "321967b6874004ce00a84959c80995a66d9c9c9e",
+      "commit": "48ad953ec4591838bd6081759586e4fd6f734dee",
       "prompts": 0,
       "reason": "已核对稳定版本中 core 的 prompt.ts 仅导出上游 schema，instruction-context.ts 仅定义上下文数据结构；当前仓库未找到可归属于 Kilo 的静态模型提示词模板，因此只记录版本、提交与来源。",
       "ref": "main",
@@ -844,7 +844,7 @@
     },
     {
       "agent": "letta-code",
-      "commit": "1483609d948e1de7de0f38e56113d6452e7d20ca",
+      "commit": "b8c3e503ce67f2a1d3c3425dea42e43af6630ac7",
       "prompts": 10,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1063,6 +1063,16 @@
       "version": "v0.34.72"
     },
     {
+      "agent": "letta-code",
+      "commit": "b8c3e503ce67f2a1d3c3425dea42e43af6630ac7",
+      "prompts": 10,
+      "ref": "v0.34.76",
+      "ref_kind": "release",
+      "repository": "letta-ai/letta-code",
+      "status": "supported",
+      "version": "v0.34.76"
+    },
+    {
       "agent": "mem0",
       "commit": "cae3d8cda89437863e047a311688d7f44cceef60",
       "prompts": 9,
@@ -1094,7 +1104,7 @@
     },
     {
       "agent": "opencode",
-      "commit": "4679fea038c4cd972c27a8b50dc8dcdb5e274aa1",
+      "commit": "9268e29823012e527d1b5ed98e3201cbedaafb4c",
       "prompts": 7,
       "ref": "dev",
       "ref_kind": "default-branch",
@@ -1183,6 +1193,16 @@
       "version": "v2.4.2"
     },
     {
+      "agent": "opencode",
+      "commit": "4e517ca4987fd57daffef1b47dd16c31c165b114",
+      "prompts": 7,
+      "ref": "v2.4.3",
+      "ref_kind": "release",
+      "repository": "anomalyco/opencode",
+      "status": "supported",
+      "version": "v2.4.3"
+    },
+    {
       "agent": "openevolve",
       "commit": "01cb16ad23d40de836f58ecaf9283318bd4d52c6",
       "prompts": 13,
@@ -1214,7 +1234,7 @@
     },
     {
       "agent": "openhands",
-      "commit": "68104e784183c292b517922c2c1ffdbcfe3097f7",
+      "commit": "f57204b8af4e881de493d813cb6a389ab9609e57",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1313,8 +1333,18 @@
       "version": "v1.64.1"
     },
     {
+      "agent": "openhands",
+      "commit": "f57204b8af4e881de493d813cb6a389ab9609e57",
+      "prompts": 7,
+      "ref": "v1.65.0",
+      "ref_kind": "release",
+      "repository": "OpenHands/software-agent-sdk",
+      "status": "supported",
+      "version": "v1.65.0"
+    },
+    {
       "agent": "openviking",
-      "commit": "1e21e5396eeef334c29b5c31035a93668b84f8df",
+      "commit": "585e854831b689f44afa8510bfc671617912838f",
       "prompts": 4,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1344,7 +1374,7 @@
     },
     {
       "agent": "pi",
-      "commit": "b9aae35961ad04dac4eba04fd64e66678efe9d12",
+      "commit": "7bfc177169bcebbdf0145eee020cd803f516d64f",
       "prompts": 1,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1424,7 +1454,7 @@
     },
     {
       "agent": "qwen-code",
-      "commit": "32d21037845a3dca1a038ab4e70c60975f0444ba",
+      "commit": "a968aec5f711c2f03963f4dca63273247816b284",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
