@@ -1,8 +1,8 @@
 # OpenHands prompt and mechanism sources
 
 - Repository: [`OpenHands/software-agent-sdk`](https://github.com/OpenHands/software-agent-sdk)
-- Selected release/branch: `v1.65.0`
-- Commit: `f57204b8af4e881de493d813cb6a389ab9609e57`
+- Selected release/branch: `v1.66.0`
+- Commit: `8d806dc2013070807f9666785c4e3f463ea1708a`
 - SPDX metadata: `MIT`
 - Collection status: `supported`
 
@@ -10,15 +10,15 @@
 
 | Module | Extractor | Pinned source |
 | --- | --- | --- |
-| `system` | `python` | [`openhands-sdk/openhands/sdk/context/prompts/sections/static.py`](https://github.com/OpenHands/software-agent-sdk/blob/f57204b8af4e881de493d813cb6a389ab9609e57/openhands-sdk/openhands/sdk/context/prompts/sections/static.py) |
-| `system` | `raw` | [`openhands-sdk/openhands/sdk/context/prompts/templates/ask_agent_template.j2`](https://github.com/OpenHands/software-agent-sdk/blob/f57204b8af4e881de493d813cb6a389ab9609e57/openhands-sdk/openhands/sdk/context/prompts/templates/ask_agent_template.j2) |
-| `system` | `raw` | [`openhands-sdk/openhands/sdk/context/prompts/templates/skill_knowledge_info.j2`](https://github.com/OpenHands/software-agent-sdk/blob/f57204b8af4e881de493d813cb6a389ab9609e57/openhands-sdk/openhands/sdk/context/prompts/templates/skill_knowledge_info.j2) |
-| `planning` | `python` | [`openhands-sdk/openhands/sdk/conversation/goal/prompts.py`](https://github.com/OpenHands/software-agent-sdk/blob/f57204b8af4e881de493d813cb6a389ab9609e57/openhands-sdk/openhands/sdk/conversation/goal/prompts.py) |
+| `system` | `python` | [`openhands-sdk/openhands/sdk/context/prompts/sections/static.py`](https://github.com/OpenHands/software-agent-sdk/blob/8d806dc2013070807f9666785c4e3f463ea1708a/openhands-sdk/openhands/sdk/context/prompts/sections/static.py) |
+| `system` | `raw` | [`openhands-sdk/openhands/sdk/context/prompts/templates/ask_agent_template.j2`](https://github.com/OpenHands/software-agent-sdk/blob/8d806dc2013070807f9666785c4e3f463ea1708a/openhands-sdk/openhands/sdk/context/prompts/templates/ask_agent_template.j2) |
+| `system` | `raw` | [`openhands-sdk/openhands/sdk/context/prompts/templates/skill_knowledge_info.j2`](https://github.com/OpenHands/software-agent-sdk/blob/8d806dc2013070807f9666785c4e3f463ea1708a/openhands-sdk/openhands/sdk/context/prompts/templates/skill_knowledge_info.j2) |
+| `planning` | `python` | [`openhands-sdk/openhands/sdk/conversation/goal/prompts.py`](https://github.com/OpenHands/software-agent-sdk/blob/8d806dc2013070807f9666785c4e3f463ea1708a/openhands-sdk/openhands/sdk/conversation/goal/prompts.py) |
 
 ## Current coverage
 
 - Coverage: `supported`.
-- Pinned upstream version: `v1.65.0` at commit `f57204b8af4e881de493d813cb6a389ab9609e57`.
+- Pinned upstream version: `v1.66.0` at commit `8d806dc2013070807f9666785c4e3f463ea1708a`.
 - OpenHands/OpenHands UI 仓库已将运行时 agent 移至 OpenHands/software-agent-sdk；采集该 SDK，并在机制文档记录迁移依据。
 - 工具环境、事件流和执行反馈由运行时注入，模板仅代表静态片段。
 
