@@ -2,8 +2,8 @@
   "agent": "pi",
   "coverage": "supported",
   "current": {
-    "default-branch": "default-branch:main:b6489a01dea6a2558f2f9af1f2b18953902a3818:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3",
-    "release": "release:v1.7.0:fb0fe823539f6d04850f6e34748c01f01f212e1f:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3"
+    "default-branch": "default-branch:main:17641b3082a01a55ce03cc9b3096b8aa70a0928a:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3",
+    "release": "release:v1.8.0:867444aa64f64a5dd69efe74a620530fa5fd37ea:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3"
   },
   "last_error": null,
   "license": "MIT",
@@ -1506,6 +1506,80 @@
       "repository": "earendil-works/pi",
       "source_commit": "b6489a01dea6a2558f2f9af1f2b18953902a3818",
       "source_committed_at": "2026-12-02T22:08:27Z",
+      "source_ref": "main",
+      "upstream_version": null
+    },
+    {
+      "adapter_sha256": "9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1",
+      "changes": {
+        "added": [],
+        "changed": [],
+        "moved": [],
+        "removed": []
+      },
+      "entries": [
+        {
+          "archive_path": "agents/pi/system/system-prompt-478f2931c92a__default__v1.8.0__867444aa64f6__20261204T014628Z.md",
+          "content_sha256": "52b86ec55caba7168f91b679de867d700924bf2641d661550566408fd6a59e48",
+          "module": "system",
+          "prompt_id": "system-prompt-478f2931c92a",
+          "source_lines": [
+            156,
+            156
+          ],
+          "source_path": "packages/coding-agent/src/core/system-prompt.ts",
+          "source_permalink": "https://github.com/earendil-works/pi/blob/867444aa64f64a5dd69efe74a620530fa5fd37ea/packages/coding-agent/src/core/system-prompt.ts#L156-L156",
+          "source_symbol": "promptSections.26",
+          "variant": "default"
+        }
+      ],
+      "extractor_version": "1.0.3",
+      "id": "release:v1.8.0:867444aa64f64a5dd69efe74a620530fa5fd37ea:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3",
+      "license": "MIT",
+      "observed_at": "2026-12-04T01:46:28Z",
+      "package_version": null,
+      "ref_kind": "release",
+      "release_published_at": "2026-12-03T12:41:14Z",
+      "repository": "earendil-works/pi",
+      "source_commit": "867444aa64f64a5dd69efe74a620530fa5fd37ea",
+      "source_committed_at": "2026-12-03T12:12:46Z",
+      "source_ref": "v1.8.0",
+      "upstream_version": "v1.8.0"
+    },
+    {
+      "adapter_sha256": "9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1",
+      "changes": {
+        "added": [],
+        "changed": [],
+        "moved": [],
+        "removed": []
+      },
+      "entries": [
+        {
+          "archive_path": "agents/pi/system/system-prompt-478f2931c92a__default__untagged__17641b3082a0__20261204T014628Z.md",
+          "content_sha256": "52b86ec55caba7168f91b679de867d700924bf2641d661550566408fd6a59e48",
+          "module": "system",
+          "prompt_id": "system-prompt-478f2931c92a",
+          "source_lines": [
+            156,
+            156
+          ],
+          "source_path": "packages/coding-agent/src/core/system-prompt.ts",
+          "source_permalink": "https://github.com/earendil-works/pi/blob/17641b3082a01a55ce03cc9b3096b8aa70a0928a/packages/coding-agent/src/core/system-prompt.ts#L156-L156",
+          "source_symbol": "promptSections.26",
+          "variant": "default"
+        }
+      ],
+      "extractor_version": "1.0.3",
+      "id": "default-branch:main:17641b3082a01a55ce03cc9b3096b8aa70a0928a:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3",
+      "license": "MIT",
+      "observed_at": "2026-12-04T01:46:28Z",
+      "package_version": null,
+      "ref_kind": "default-branch",
+      "release_published_at": null,
+      "repository": "earendil-works/pi",
+      "source_commit": "17641b3082a01a55ce03cc9b3096b8aa70a0928a",
+      "source_committed_at": "2026-12-04T01:37:19Z",
       "source_ref": "main",
       "upstream_version": null
     }
