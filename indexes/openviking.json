@@ -2,7 +2,7 @@
   "agent": "openviking",
   "coverage": "supported",
   "current": {
-    "default-branch": "default-branch:main:ec94e0d9c368df1dbbcd8ceae0e3917634274cd6:443142e6ef2493098ea09d202bd0afdd88ae619038badcda31ca224acafd2b7b:1.0.3",
+    "default-branch": "default-branch:main:6a1202fbb1b7c2441e99e0f293437d9859707478:443142e6ef2493098ea09d202bd0afdd88ae619038badcda31ca224acafd2b7b:1.0.3",
     "release": "release:v0.5.4.1:86edb40a01733490b930266dcfcab7c2cebf94b3:443142e6ef2493098ea09d202bd0afdd88ae619038badcda31ca224acafd2b7b:1.0.3"
   },
   "last_error": null,
@@ -3041,6 +3041,85 @@
       "repository": "volcengine/OpenViking",
       "source_commit": "ec94e0d9c368df1dbbcd8ceae0e3917634274cd6",
       "source_committed_at": "2026-12-08T11:24:49Z",
+      "source_ref": "main",
+      "upstream_version": null
+    },
+    {
+      "adapter_sha256": "443142e6ef2493098ea09d202bd0afdd88ae619038badcda31ca224acafd2b7b",
+      "changes": {
+        "added": [],
+        "changed": [],
+        "moved": [],
+        "removed": []
+      },
+      "entries": [
+        {
+          "archive_path": "agents/openviking/evolution/SKILL-396536d04008__default__untagged__6a1202fbb1b7__20261209T122251Z.md",
+          "content_sha256": "850e6f3cf8c6ac60974d980f2942838300e4e27807fc105e14e311913d56f2ff",
+          "module": "evolution",
+          "prompt_id": "SKILL-396536d04008",
+          "source_lines": [
+            1,
+            137
+          ],
+          "source_path": "agent-plugins/skills/ov-experience-memory/SKILL.md",
+          "source_permalink": "https://github.com/volcengine/OpenViking/blob/6a1202fbb1b7c2441e99e0f293437d9859707478/agent-plugins/skills/ov-experience-memory/SKILL.md#L1-L137",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/openviking/memory/SKILL-18bfcb6aa9a6__default__untagged__6a1202fbb1b7__20261209T122251Z.md",
+          "content_sha256": "724322c01674c02027e0e8f36f54fdda3ce22e7a9a3a90f39eaebe99e6a625dc",
+          "module": "memory",
+          "prompt_id": "SKILL-18bfcb6aa9a6",
+          "source_lines": [
+            1,
+            124
+          ],
+          "source_path": "agent-plugins/skills/openviking-memory/SKILL.md",
+          "source_permalink": "https://github.com/volcengine/OpenViking/blob/6a1202fbb1b7c2441e99e0f293437d9859707478/agent-plugins/skills/openviking-memory/SKILL.md#L1-L124",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/openviking/memory/json_protocol-319d084fa0b0__default__untagged__6a1202fbb1b7__20261209T122251Z.md",
+          "content_sha256": "3aec7f65523cd66ae785ab98f0e7f5882ece8ef2870a1f88917b101a2dc235ab",
+          "module": "memory",
+          "prompt_id": "json_protocol-319d084fa0b0",
+          "source_lines": [
+            106,
+            110
+          ],
+          "source_path": "openviking/session/memory/extraction_output_protocol/json_protocol.py",
+          "source_permalink": "https://github.com/volcengine/OpenViking/blob/6a1202fbb1b7c2441e99e0f293437d9859707478/openviking/session/memory/extraction_output_protocol/json_protocol.py#L106-L110",
+          "source_symbol": "module.JsonExtractionOutputProtocol.render_final_instruction.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/openviking/memory/python_protocol-7430eba90411__default__untagged__6a1202fbb1b7__20261209T122251Z.md",
+          "content_sha256": "b051d8f0f0b35a52c008a8d59f5b03e5440638bd6c0a58d46e3a7d96ee06de93",
+          "module": "memory",
+          "prompt_id": "python_protocol-7430eba90411",
+          "source_lines": [
+            309,
+            311
+          ],
+          "source_path": "openviking/session/memory/extraction_output_protocol/python_protocol.py",
+          "source_permalink": "https://github.com/volcengine/OpenViking/blob/6a1202fbb1b7c2441e99e0f293437d9859707478/openviking/session/memory/extraction_output_protocol/python_protocol.py#L309-L311",
+          "source_symbol": "module.PythonExtractionOutputProtocol.render_final_instruction.1",
+          "variant": "default"
+        }
+      ],
+      "extractor_version": "1.0.3",
+      "id": "default-branch:main:6a1202fbb1b7c2441e99e0f293437d9859707478:443142e6ef2493098ea09d202bd0afdd88ae619038badcda31ca224acafd2b7b:1.0.3",
+      "license": "AGPL-3.0-only",
+      "observed_at": "2026-12-09T12:22:51Z",
+      "package_version": null,
+      "ref_kind": "default-branch",
+      "release_published_at": null,
+      "repository": "volcengine/OpenViking",
+      "source_commit": "6a1202fbb1b7c2441e99e0f293437d9859707478",
+      "source_committed_at": "2026-12-09T11:29:12Z",
       "source_ref": "main",
       "upstream_version": null
     }

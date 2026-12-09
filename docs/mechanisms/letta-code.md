@@ -1,8 +1,8 @@
 # Letta Code prompt and mechanism sources
 
 - Repository: [`letta-ai/letta-code`](https://github.com/letta-ai/letta-code)
-- Selected release/branch: `v0.34.97`
-- Commit: `c91d44d89f0b0f582a73ae35f0520c71ae30d0ba`
+- Selected release/branch: `v0.34.98`
+- Commit: `17026e2fb2f4b04127477230577a0d5ad11e155d`
 - SPDX metadata: `Apache-2.0`
 - Collection status: `supported`
 
@@ -10,21 +10,21 @@
 
 | Module | Extractor | Pinned source |
 | --- | --- | --- |
-| `system` | `raw` | [`src/agent/prompts/letta.md`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/prompts/letta.md) |
-| `system` | `raw` | [`src/agent/prompts/letta_local_memfs.md`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/prompts/letta_local_memfs.md) |
-| `system` | `raw` | [`src/agent/prompts/letta_no_memfs.md`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/prompts/letta_no_memfs.md) |
-| `system` | `raw` | [`src/agent/prompts/letta_root_memfs.md`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/prompts/letta_root_memfs.md) |
-| `memory` | `raw` | [`src/agent/prompts/memory_filesystem.mdx`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/prompts/memory_filesystem.mdx) |
-| `memory` | `raw` | [`src/agent/prompts/recall_subagent.md`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/prompts/recall_subagent.md) |
-| `memory` | `raw` | [`src/agent/prompts/recall_subagent_local.md`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/prompts/recall_subagent_local.md) |
-| `memory` | `raw` | [`src/agent/subagents/builtin/memory.md`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/subagents/builtin/memory.md) |
-| `reflection` | `raw` | [`src/agent/subagents/builtin/reflection-v2.md`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/subagents/builtin/reflection-v2.md) |
-| `reflection` | `raw` | [`src/agent/subagents/builtin/reflection.md`](https://github.com/letta-ai/letta-code/blob/c91d44d89f0b0f582a73ae35f0520c71ae30d0ba/src/agent/subagents/builtin/reflection.md) |
+| `system` | `raw` | [`src/agent/prompts/letta.md`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/prompts/letta.md) |
+| `system` | `raw` | [`src/agent/prompts/letta_local_memfs.md`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/prompts/letta_local_memfs.md) |
+| `system` | `raw` | [`src/agent/prompts/letta_no_memfs.md`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/prompts/letta_no_memfs.md) |
+| `system` | `raw` | [`src/agent/prompts/letta_root_memfs.md`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/prompts/letta_root_memfs.md) |
+| `memory` | `raw` | [`src/agent/prompts/memory_filesystem.mdx`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/prompts/memory_filesystem.mdx) |
+| `memory` | `raw` | [`src/agent/prompts/recall_subagent.md`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/prompts/recall_subagent.md) |
+| `memory` | `raw` | [`src/agent/prompts/recall_subagent_local.md`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/prompts/recall_subagent_local.md) |
+| `memory` | `raw` | [`src/agent/subagents/builtin/memory.md`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/subagents/builtin/memory.md) |
+| `reflection` | `raw` | [`src/agent/subagents/builtin/reflection-v2.md`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/subagents/builtin/reflection-v2.md) |
+| `reflection` | `raw` | [`src/agent/subagents/builtin/reflection.md`](https://github.com/letta-ai/letta-code/blob/17026e2fb2f4b04127477230577a0d5ad11e155d/src/agent/subagents/builtin/reflection.md) |
 
 ## Current coverage
 
 - Coverage: `supported`.
-- Pinned upstream version: `v0.34.97` at commit `c91d44d89f0b0f582a73ae35f0520c71ae30d0ba`.
+- Pinned upstream version: `v0.34.98` at commit `17026e2fb2f4b04127477230577a0d5ad11e155d`.
 - source_claude.md、source_codex.md 等声明从其他产品预设或社区渠道导入的提示词不纳入 Letta Code 官方内容；核心 Memory Filesystem 和反思 Agent 模板取自 Letta Code 自有路径。
 
 ## Collection notes

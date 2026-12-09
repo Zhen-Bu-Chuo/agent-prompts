@@ -2,7 +2,7 @@
   "agent": "graphiti",
   "coverage": "supported",
   "current": {
-    "default-branch": "default-branch:main:736cc2a1bf96a375242c94d2642b5ecb1b1fe1e2:15e8d4ef2b5c45437905de53e2f015dc2ba4ecf3d781572632e915c1987573eb:1.0.3",
+    "default-branch": "default-branch:main:73499b82056de97cb3359e1bd84c98696c7ef39b:15e8d4ef2b5c45437905de53e2f015dc2ba4ecf3d781572632e915c1987573eb:1.0.3",
     "release": "release:v0.32.1:b22ae9eb76e7caeb285396f1838c85ef1c35494e:15e8d4ef2b5c45437905de53e2f015dc2ba4ecf3d781572632e915c1987573eb:1.0.3"
   },
   "last_error": null,
@@ -7934,6 +7934,227 @@
       "repository": "getzep/graphiti",
       "source_commit": "736cc2a1bf96a375242c94d2642b5ecb1b1fe1e2",
       "source_committed_at": "2026-12-01T17:22:21Z",
+      "source_ref": "main",
+      "upstream_version": null
+    },
+    {
+      "adapter_sha256": "15e8d4ef2b5c45437905de53e2f015dc2ba4ecf3d781572632e915c1987573eb",
+      "changes": {
+        "added": [],
+        "changed": [
+          {
+            "after": "agents/graphiti/memory/extract_nodes_and_edges-656b5ebd36a0__default__untagged__73499b82056d__20261209T122241Z.md",
+            "before": "agents/graphiti/memory/extract_nodes_and_edges-656b5ebd36a0__default__untagged__736cc2a1bf96__20261202T222550Z.md",
+            "prompt_id": "extract_nodes_and_edges-656b5ebd36a0"
+          },
+          {
+            "after": "agents/graphiti/memory/lib-d22e74e7fb34__default__untagged__73499b82056d__20261209T122241Z.md",
+            "before": "agents/graphiti/memory/lib-d22e74e7fb34__default__untagged__736cc2a1bf96__20261202T222550Z.md",
+            "prompt_id": "lib-d22e74e7fb34"
+          }
+        ],
+        "moved": [
+          {
+            "after": "graphiti_core/prompts/extract_nodes_and_edges.py",
+            "archive_path": "agents/graphiti/memory/extract_nodes_and_edges-dc580b589a32__default__untagged__73499b82056d__20261209T122241Z.md",
+            "before": "graphiti_core/prompts/extract_nodes_and_edges.py"
+          }
+        ],
+        "removed": [
+          "eval-283cb26fd0b1",
+          "eval-d25d0f69da0a",
+          "eval-9a0aa3f10403",
+          "eval-cd331fec6964",
+          "eval-b6e1d25311c3",
+          "eval-cdb2a85f9e14",
+          "eval-3f9059b2259e",
+          "eval-0e250a941641",
+          "extract_nodes-afe7056eafdc",
+          "extract_nodes-f56f50d2cec1",
+          "lib-8a6cd1a06ef7",
+          "snippets-d3eb767cbeb6"
+        ]
+      },
+      "entries": [
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes-fb80cbf7d197__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "5f929bb60d6462e8ae6cdf02b2519192034a1545559bcc27c48afe12d88becd0",
+          "module": "memory",
+          "prompt_id": "extract_nodes-fb80cbf7d197",
+          "source_lines": [
+            471,
+            539
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes.py#L471-L539",
+          "source_symbol": "module._entity_episode_summary_system_prompt.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes-456872b751a7__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "a7b4765e61d25b2c32ec503fb7f25212f90aec0e31e56d6e52addc60f37cceda",
+          "module": "memory",
+          "prompt_id": "extract_nodes-456872b751a7",
+          "source_lines": [
+            206,
+            207
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes.py#L206-L207",
+          "source_symbol": "module.extract_json.sys_prompt.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes-99b651c1124c__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "94523e762c83fbae28b20b7f52c5ee9cd5dbc9e20091f2efde428e5bbb64dedc",
+          "module": "memory",
+          "prompt_id": "extract_nodes-99b651c1124c",
+          "source_lines": [
+            210,
+            262
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes.py#L210-L262",
+          "source_symbol": "module.extract_json.user_prompt.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes-fb54d70f0c82__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "9fca5886992309bcd80ebb907254ef6c630af03581254fdeecc825c0bbe0a657",
+          "module": "memory",
+          "prompt_id": "extract_nodes-fb54d70f0c82",
+          "source_lines": [
+            76,
+            77
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes.py#L76-L77",
+          "source_symbol": "module.extract_message.sys_prompt.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes-2e15ebce361a__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "9e7741e089182094d051c586557397a30b1717a4dd24c1df103e48105fd06f57",
+          "module": "memory",
+          "prompt_id": "extract_nodes-2e15ebce361a",
+          "source_lines": [
+            80,
+            197
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes.py#L80-L197",
+          "source_symbol": "module.extract_message.user_prompt.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes-fd9216cfae0a__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "ea864d298da3fc748ca83876e032937a058eb7cc28973fb13e7166370baa9b9f",
+          "module": "memory",
+          "prompt_id": "extract_nodes-fd9216cfae0a",
+          "source_lines": [
+            271,
+            272
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes.py#L271-L272",
+          "source_symbol": "module.extract_text.sys_prompt.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes-d7ba09599aa4__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "27bea0a1d42ffce50f8ce839d4d8e6fe7902176a7bd855041d52b563ceb52705",
+          "module": "memory",
+          "prompt_id": "extract_nodes-d7ba09599aa4",
+          "source_lines": [
+            275,
+            331
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes.py#L275-L331",
+          "source_symbol": "module.extract_text.user_prompt.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes_and_edges-dc580b589a32__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "808e046c7b9f21e845cf58b1e9ad5d37b9ad0d55bd683f739c380883e2e40d1d",
+          "module": "memory",
+          "prompt_id": "extract_nodes_and_edges-dc580b589a32",
+          "source_lines": [
+            118,
+            144
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes_and_edges.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes_and_edges.py#L118-L144",
+          "source_symbol": "module._COMBINED_EXTRACTION_INSTRUCTIONS.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes_and_edges-86e22a6dc505__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "9c8a6ac357b072e9a90b85f102a5cf94541772493523066a88030673012ab8b9",
+          "module": "memory",
+          "prompt_id": "extract_nodes_and_edges-86e22a6dc505",
+          "source_lines": [
+            115,
+            115
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes_and_edges.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes_and_edges.py#L115-L115",
+          "source_symbol": "module._SYSTEM_PROMPT.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes_and_edges-f721a456df96__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "f52deea7ad1ec0db807a174f85e28727ca80dbb467f622a3f2a5d48de4b90c5e",
+          "module": "memory",
+          "prompt_id": "extract_nodes_and_edges-f721a456df96",
+          "source_lines": [
+            106,
+            112
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes_and_edges.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes_and_edges.py#L106-L112",
+          "source_symbol": "module._build_custom_instructions_section.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/extract_nodes_and_edges-656b5ebd36a0__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "e4013778ca71a7c8f8b2b6c5d6f17d10b5a15a9bf360ba4a2b90ff616cfda9c4",
+          "module": "memory",
+          "prompt_id": "extract_nodes_and_edges-656b5ebd36a0",
+          "source_lines": [
+            148,
+            162
+          ],
+          "source_path": "graphiti_core/prompts/extract_nodes_and_edges.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/extract_nodes_and_edges.py#L148-L162",
+          "source_symbol": "module._build_extract_user_prompt.1",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/graphiti/memory/lib-d22e74e7fb34__default__untagged__73499b82056d__20261209T122241Z.md",
+          "content_sha256": "6d0aa850ef0b866d902f536d3943ad31e3d3078741c6d37f00be5c096308898e",
+          "module": "memory",
+          "prompt_id": "lib-d22e74e7fb34",
+          "source_lines": [
+            360,
+            360
+          ],
+          "source_path": "graphiti_core/prompts/lib.py",
+          "source_permalink": "https://github.com/getzep/graphiti/blob/73499b82056de97cb3359e1bd84c98696c7ef39b/graphiti_core/prompts/lib.py#L360-L360",
+          "source_symbol": "module.ensure_chat_prompt.1",
+          "variant": "default"
+        }
+      ],
+      "extractor_version": "1.0.3",
+      "id": "default-branch:main:73499b82056de97cb3359e1bd84c98696c7ef39b:15e8d4ef2b5c45437905de53e2f015dc2ba4ecf3d781572632e915c1987573eb:1.0.3",
+      "license": "Apache-2.0",
+      "observed_at": "2026-12-09T12:22:41Z",
+      "package_version": null,
+      "ref_kind": "default-branch",
+      "release_published_at": null,
+      "repository": "getzep/graphiti",
+      "source_commit": "73499b82056de97cb3359e1bd84c98696c7ef39b",
+      "source_committed_at": "2026-12-08T17:16:31Z",
       "source_ref": "main",
       "upstream_version": null
     }
