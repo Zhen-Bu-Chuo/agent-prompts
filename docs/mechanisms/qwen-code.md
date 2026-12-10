@@ -2,7 +2,7 @@
 
 - Repository: [`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code)
 - Selected release/branch: `main`
-- Commit: `28049214bc21b7c353021befc0e8831d79f58a1a`
+- Commit: `f52a79d5ab52c5bd4376cab582f0386ab3261cb5`
 - SPDX metadata: `Apache-2.0`
 - Collection status: `partial`
 
@@ -10,34 +10,34 @@
 
 | Module | Extractor | Pinned source |
 | --- | --- | --- |
-| `skills` | `raw` | [`.qwen/skills/agent-reproduce-align/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/agent-reproduce-align/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/agent-reproduce-feature/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/agent-reproduce-feature/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/autofix/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/autofix/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/bugfix/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/bugfix/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/ci-flaky-patrol/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/ci-flaky-patrol/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/codegraph/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/codegraph/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/create-issue/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/create-issue/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/deflake/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/deflake/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/docs-audit-and-refresh/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/docs-audit-and-refresh/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/docs-update-from-diff/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/docs-update-from-diff/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/e2e-testing/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/e2e-testing/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/feat-dev/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/feat-dev/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/find-simplifications/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/find-simplifications/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/memory-leak-debug/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/memory-leak-debug/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/prepare-pr/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/prepare-pr/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/qwen-code-claw/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/qwen-code-claw/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/repo-hygiene/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/repo-hygiene/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/structured-debugging/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/structured-debugging/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/terminal-capture/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/terminal-capture/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/tmux-real-user-testing/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/tmux-real-user-testing/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/triage/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/triage/SKILL.md) |
-| `skills` | `raw` | [`.qwen/skills/verify-pr/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/.qwen/skills/verify-pr/SKILL.md) |
-| `context` | `js-strings` | [`packages/cli/src/acp-integration/live/live-backend-instructions.ts`](https://github.com/QwenLM/qwen-code/blob/28049214bc21b7c353021befc0e8831d79f58a1a/packages/cli/src/acp-integration/live/live-backend-instructions.ts) |
+| `skills` | `raw` | [`.qwen/skills/agent-reproduce-align/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/agent-reproduce-align/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/agent-reproduce-feature/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/agent-reproduce-feature/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/autofix/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/autofix/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/bugfix/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/bugfix/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/ci-flaky-patrol/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/ci-flaky-patrol/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/codegraph/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/codegraph/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/create-issue/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/create-issue/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/deflake/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/deflake/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/docs-audit-and-refresh/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/docs-audit-and-refresh/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/docs-update-from-diff/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/docs-update-from-diff/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/e2e-testing/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/e2e-testing/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/feat-dev/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/feat-dev/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/find-simplifications/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/find-simplifications/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/memory-leak-debug/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/memory-leak-debug/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/prepare-pr/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/prepare-pr/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/qwen-code-claw/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/qwen-code-claw/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/repo-hygiene/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/repo-hygiene/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/structured-debugging/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/structured-debugging/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/terminal-capture/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/terminal-capture/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/tmux-real-user-testing/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/tmux-real-user-testing/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/triage/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/triage/SKILL.md) |
+| `skills` | `raw` | [`.qwen/skills/verify-pr/SKILL.md`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/.qwen/skills/verify-pr/SKILL.md) |
+| `context` | `js-strings` | [`packages/cli/src/acp-integration/live/live-backend-instructions.ts`](https://github.com/QwenLM/qwen-code/blob/f52a79d5ab52c5bd4376cab582f0386ab3261cb5/packages/cli/src/acp-integration/live/live-backend-instructions.ts) |
 
 ## Current coverage
 
 - Coverage: `partial`.
-- Pinned upstream version: `main` at commit `28049214bc21b7c353021befc0e8831d79f58a1a`.
+- Pinned upstream version: `main` at commit `f52a79d5ab52c5bd4376cab582f0386ab3261cb5`.
 - 主分支当前提交用于 version=null 首次归档；CLI 包发布标签暂未核实匹配。
 - 排除上游明确标注从 Claude Code 二进制逐字复制的第三方模板，仅保留 Qwen 自有源码和技能。
 

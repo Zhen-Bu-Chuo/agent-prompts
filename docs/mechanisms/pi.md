@@ -1,8 +1,8 @@
 # Pi Agent prompt and mechanism sources
 
 - Repository: [`earendil-works/pi`](https://github.com/earendil-works/pi)
-- Selected release/branch: `v1.8.0`
-- Commit: `867444aa64f64a5dd69efe74a620530fa5fd37ea`
+- Selected release/branch: `v1.9.0`
+- Commit: `1a6ac0bd5f435e21e35f1f9314ac24765664820d`
 - SPDX metadata: `MIT`
 - Collection status: `supported`
 
@@ -10,12 +10,12 @@
 
 | Module | Extractor | Pinned source |
 | --- | --- | --- |
-| `system` | `js-strings` | [`packages/coding-agent/src/core/system-prompt.ts`](https://github.com/earendil-works/pi/blob/867444aa64f64a5dd69efe74a620530fa5fd37ea/packages/coding-agent/src/core/system-prompt.ts) |
+| `system` | `js-strings` | [`packages/coding-agent/src/core/system-prompt.ts`](https://github.com/earendil-works/pi/blob/1a6ac0bd5f435e21e35f1f9314ac24765664820d/packages/coding-agent/src/core/system-prompt.ts) |
 
 ## Current coverage
 
 - Coverage: `supported`.
-- Pinned upstream version: `v1.8.0` at commit `867444aa64f64a5dd69efe74a620530fa5fd37ea`.
+- Pinned upstream version: `v1.9.0` at commit `1a6ac0bd5f435e21e35f1f9314ac24765664820d`.
 - 上游仓库已迁移至 earendil-works/pi；以 GitHub 重定向后的提交为归档来源。
 - 覆盖 coding-agent 包提示词模板与 system prompt，不采集各运行时扩展和用户配置。
 
