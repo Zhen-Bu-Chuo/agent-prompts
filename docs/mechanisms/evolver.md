@@ -1,8 +1,8 @@
 # EvoMap Evolver prompt and mechanism sources
 
 - Repository: [`EvoMap/evolver`](https://github.com/EvoMap/evolver)
-- Selected release/branch: `v2.0.61`
-- Commit: `4717d7295320c4bb0346de3a95da58f64bea910f`
+- Selected release/branch: `v2.0.62`
+- Commit: `34f7a0504b5b6e6ec0b0fb233fa2baf758c2832f`
 - SPDX metadata: `GPL-3.0-or-later`
 - Collection status: `partial`
 
@@ -10,12 +10,12 @@
 
 | Module | Extractor | Pinned source |
 | --- | --- | --- |
-| `evolution` | `js-strings` | [`packages/evolver-core/dist/exec/prompt.js`](https://github.com/EvoMap/evolver/blob/4717d7295320c4bb0346de3a95da58f64bea910f/packages/evolver-core/dist/exec/prompt.js) |
+| `evolution` | `js-strings` | [`packages/evolver-core/dist/exec/prompt.js`](https://github.com/EvoMap/evolver/blob/34f7a0504b5b6e6ec0b0fb233fa2baf758c2832f/packages/evolver-core/dist/exec/prompt.js) |
 
 ## Current coverage
 
 - Coverage: `partial`.
-- Pinned upstream version: `v2.0.61` at commit `4717d7295320c4bb0346de3a95da58f64bea910f`.
+- Pinned upstream version: `v2.0.62` at commit `34f7a0504b5b6e6ec0b0fb233fa2baf758c2832f`.
 - v2.0.46 只提供 transpiled dist 源码；README 标注 GPL-3.0-or-later，没有独立根 LICENSE 文件。保留 README license 声明与源码链接。
 - personality/prompt.js 已混淆并排除；exec/prompt.js 中仅保存静态可读字符串片段，标记为片段而非重建完整运行时 prompt。
 

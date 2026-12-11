@@ -1,8 +1,8 @@
 # Hindsight / Graphiti prompt and mechanism sources
 
 - Repository: [`vectorize-io/hindsight`](https://github.com/vectorize-io/hindsight)
-- Selected release/branch: `v1.3.1`
-- Commit: `931ace5ed911be6e988ed388f115823eb25109f6`
+- Selected release/branch: `v1.3.2`
+- Commit: `a37f1f3bc7541195ffbb1492b34d957198475698`
 - SPDX metadata: `MIT`
 - Collection status: `supported`
 
@@ -10,13 +10,13 @@
 
 | Module | Extractor | Pinned source |
 | --- | --- | --- |
-| `memory` | `python` | [`hindsight-api-slim/hindsight_api/engine/consolidation/prompts.py`](https://github.com/vectorize-io/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/hindsight-api-slim/hindsight_api/engine/consolidation/prompts.py) |
-| `reflection` | `python` | [`hindsight-api-slim/hindsight_api/engine/reflect/prompts.py`](https://github.com/vectorize-io/hindsight/blob/931ace5ed911be6e988ed388f115823eb25109f6/hindsight-api-slim/hindsight_api/engine/reflect/prompts.py) |
+| `memory` | `python` | [`hindsight-api-slim/hindsight_api/engine/consolidation/prompts.py`](https://github.com/vectorize-io/hindsight/blob/a37f1f3bc7541195ffbb1492b34d957198475698/hindsight-api-slim/hindsight_api/engine/consolidation/prompts.py) |
+| `reflection` | `python` | [`hindsight-api-slim/hindsight_api/engine/reflect/prompts.py`](https://github.com/vectorize-io/hindsight/blob/a37f1f3bc7541195ffbb1492b34d957198475698/hindsight-api-slim/hindsight_api/engine/reflect/prompts.py) |
 
 ## Current coverage
 
 - Coverage: `supported`.
-- Pinned upstream version: `v1.3.1` at commit `931ace5ed911be6e988ed388f115823eb25109f6`.
+- Pinned upstream version: `v1.3.2` at commit `a37f1f3bc7541195ffbb1492b34d957198475698`.
 - Graphiti/Hindsight 产品别名按用户附件记录；仓库实际为 Hindsight。采集 retain/recall/reflect pipeline 的自身提示词源码，不采集外部集成 Agent 内容。
 
 ## Collection notes

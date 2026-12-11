@@ -52,7 +52,7 @@
     },
     {
       "agent": "claude-code",
-      "commit": "27989b194550a1c31a718ac70ddcda19f860602b",
+      "commit": "06f442e9ebf1cea901a420b6ea7b09e4fb34073c",
       "prompts": 0,
       "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
       "ref": "main",
@@ -304,6 +304,17 @@
       "version": "v2.1.341"
     },
     {
+      "agent": "claude-code",
+      "commit": "5efafcb7de1a3075ecef3e21e3097e7e9831417a",
+      "prompts": 0,
+      "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
+      "ref": "v2.1.345",
+      "ref_kind": "release",
+      "repository": "anthropics/claude-code",
+      "status": "unavailable",
+      "version": "v2.1.345"
+    },
+    {
       "agent": "cline",
       "commit": "271201e0432e841a32e04ed4b00ee95d75cf7624",
       "prompts": 2,
@@ -345,7 +356,7 @@
     },
     {
       "agent": "codex",
-      "commit": "3ce49efb2151da65cd03d45b6ba46441b7edcfcd",
+      "commit": "55616cb8eac4e7e05162eed041442bc3e6854fba",
       "prompts": 170,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -472,6 +483,16 @@
       "repository": "openai/codex",
       "status": "partial",
       "version": "rust-v0.175.0"
+    },
+    {
+      "agent": "codex",
+      "commit": "68bee04c62461278e97c4b88a9b04770aaa8539b",
+      "prompts": 170,
+      "ref": "rust-v0.177.1",
+      "ref_kind": "release",
+      "repository": "openai/codex",
+      "status": "partial",
+      "version": "rust-v0.177.1"
     },
     {
       "agent": "cognee",
@@ -605,7 +626,7 @@
     },
     {
       "agent": "gemini-cli",
-      "commit": "35ffa2f5c33482848418bda71b8e3585b93d2d6b",
+      "commit": "3b93d2adadb078e516eb71c51b97d5150ff05c15",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -705,7 +726,7 @@
     },
     {
       "agent": "goose",
-      "commit": "1e8021b9d08d997240476e260dbf1ffa71e63626",
+      "commit": "69c60d3ab9ee847acb4c61d7dabcff13b1503b4a",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -814,8 +835,18 @@
       "version": "v1.62.0"
     },
     {
+      "agent": "goose",
+      "commit": "b36eb94b2627949b741a07834646bb6b41717061",
+      "prompts": 7,
+      "ref": "v1.63.0",
+      "ref_kind": "release",
+      "repository": "aaif-goose/goose",
+      "status": "supported",
+      "version": "v1.63.0"
+    },
+    {
       "agent": "graphiti",
-      "commit": "73499b82056de97cb3359e1bd84c98696c7ef39b",
+      "commit": "d34b01a4c3931ee320ced9ac72756075f970d3d1",
       "prompts": 12,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -845,7 +876,7 @@
     },
     {
       "agent": "hermes",
-      "commit": "4c6662f74a760d05691beb7841f7ef631c93a397",
+      "commit": "9c2fd4d5c0dd36e9c31ede2bb1bae7f05b1bb132",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -865,8 +896,8 @@
     },
     {
       "agent": "hindsight",
-      "commit": "4125649a18a3d749db569b93cd7ded802e41eb31",
-      "prompts": 76,
+      "commit": "2559e0f4b5acd30f11b7004d8d51101d11889b1f",
+      "prompts": 77,
       "ref": "main",
       "ref_kind": "default-branch",
       "repository": "vectorize-io/hindsight",
@@ -934,8 +965,18 @@
       "version": "v1.3.1"
     },
     {
+      "agent": "hindsight",
+      "commit": "a37f1f3bc7541195ffbb1492b34d957198475698",
+      "prompts": 77,
+      "ref": "v1.3.2",
+      "ref_kind": "release",
+      "repository": "vectorize-io/hindsight",
+      "status": "supported",
+      "version": "v1.3.2"
+    },
+    {
       "agent": "kilocode",
-      "commit": "ab82cc1e44dedcca6280cf30f57e539e9ffa266b",
+      "commit": "5654743291391ea598ddffc0d66152ada5e5716e",
       "prompts": 0,
       "reason": "已核对稳定版本中 core 的 prompt.ts 仅导出上游 schema，instruction-context.ts 仅定义上下文数据结构；当前仓库未找到可归属于 Kilo 的静态模型提示词模板，因此只记录版本、提交与来源。",
       "ref": "main",
@@ -990,7 +1031,7 @@
     },
     {
       "agent": "langmem",
-      "commit": "162f0c57208c13e21c5d3fac580bcdb7b74f42cd",
+      "commit": "103dbd0c9e11eefd652e792bd4597aece8de2456",
       "prompts": 11,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1011,7 +1052,7 @@
     },
     {
       "agent": "letta-code",
-      "commit": "7800ce2eca6f8fd64a3502e74d4c6e7917498e3f",
+      "commit": "c00e3e6a51b7b095419c31a1104a972bfbcd8695",
       "prompts": 10,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1351,7 +1392,7 @@
     },
     {
       "agent": "opencode",
-      "commit": "3e3c22bd3a82545c5c2bc0479721a379bd9273d9",
+      "commit": "304db398c0257014c2e73cb5115bfb1390baa817",
       "prompts": 7,
       "ref": "dev",
       "ref_kind": "default-branch",
@@ -1501,7 +1542,7 @@
     },
     {
       "agent": "openevolve",
-      "commit": "a183518d99c37c27024f459e644eafda492645f8",
+      "commit": "e833158b1732a8cbad19eb1893212495ef9ff194",
       "prompts": 13,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1531,7 +1572,7 @@
     },
     {
       "agent": "openhands",
-      "commit": "7303b9fad0810856f28bd4e1345c71bb4be017e2",
+      "commit": "e60a0f90162b4532f7809e8710a7e1ef99ecf607",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1671,7 +1712,7 @@
     },
     {
       "agent": "openviking",
-      "commit": "f4ee389f8cd38e5e5cf159216b1e2c52149bf9ae",
+      "commit": "435740bffe4c27b4a76979998ab3002d1047f475",
       "prompts": 4,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1701,7 +1742,7 @@
     },
     {
       "agent": "pi",
-      "commit": "f489d8a1834f68466de56c85b30e927d6bcd6a0c",
+      "commit": "545060c53ff0276f18e1a62da286643aa70cac86",
       "prompts": 1,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1800,8 +1841,18 @@
       "version": "v1.9.0"
     },
     {
+      "agent": "pi",
+      "commit": "85d8aa1104042064da11f68c1f77cbd931dbb769",
+      "prompts": 1,
+      "ref": "v1.9.1",
+      "ref_kind": "release",
+      "repository": "earendil-works/pi",
+      "status": "supported",
+      "version": "v1.9.1"
+    },
+    {
       "agent": "qwen-code",
-      "commit": "f52a79d5ab52c5bd4376cab582f0386ab3261cb5",
+      "commit": "38e7794b1fae0f269b9c1fb377ad2c6d170215ac",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",

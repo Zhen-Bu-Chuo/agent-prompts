@@ -1,8 +1,8 @@
 # Goose prompt and mechanism sources
 
 - Repository: [`aaif-goose/goose`](https://github.com/aaif-goose/goose)
-- Selected release/branch: `v1.62.0`
-- Commit: `12226d47d49606fae384e3e212c68f08ef862454`
+- Selected release/branch: `v1.63.0`
+- Commit: `b36eb94b2627949b741a07834646bb6b41717061`
 - SPDX metadata: `Apache-2.0`
 - Collection status: `supported`
 
@@ -10,18 +10,18 @@
 
 | Module | Extractor | Pinned source |
 | --- | --- | --- |
-| `system` | `raw` | [`crates/goose/src/prompts/apps_create.md`](https://github.com/aaif-goose/goose/blob/12226d47d49606fae384e3e212c68f08ef862454/crates/goose/src/prompts/apps_create.md) |
-| `system` | `raw` | [`crates/goose/src/prompts/apps_iterate.md`](https://github.com/aaif-goose/goose/blob/12226d47d49606fae384e3e212c68f08ef862454/crates/goose/src/prompts/apps_iterate.md) |
-| `system` | `raw` | [`crates/goose/src/prompts/permission_judge.md`](https://github.com/aaif-goose/goose/blob/12226d47d49606fae384e3e212c68f08ef862454/crates/goose/src/prompts/permission_judge.md) |
-| `system` | `raw` | [`crates/goose/src/prompts/session_name.md`](https://github.com/aaif-goose/goose/blob/12226d47d49606fae384e3e212c68f08ef862454/crates/goose/src/prompts/session_name.md) |
-| `system` | `raw` | [`crates/goose/src/prompts/subagent_system.md`](https://github.com/aaif-goose/goose/blob/12226d47d49606fae384e3e212c68f08ef862454/crates/goose/src/prompts/subagent_system.md) |
-| `system` | `raw` | [`crates/goose/src/prompts/system.md`](https://github.com/aaif-goose/goose/blob/12226d47d49606fae384e3e212c68f08ef862454/crates/goose/src/prompts/system.md) |
-| `system` | `raw` | [`crates/goose/src/prompts/tiny_model_system.md`](https://github.com/aaif-goose/goose/blob/12226d47d49606fae384e3e212c68f08ef862454/crates/goose/src/prompts/tiny_model_system.md) |
+| `system` | `raw` | [`crates/goose/src/prompts/apps_create.md`](https://github.com/aaif-goose/goose/blob/b36eb94b2627949b741a07834646bb6b41717061/crates/goose/src/prompts/apps_create.md) |
+| `system` | `raw` | [`crates/goose/src/prompts/apps_iterate.md`](https://github.com/aaif-goose/goose/blob/b36eb94b2627949b741a07834646bb6b41717061/crates/goose/src/prompts/apps_iterate.md) |
+| `system` | `raw` | [`crates/goose/src/prompts/permission_judge.md`](https://github.com/aaif-goose/goose/blob/b36eb94b2627949b741a07834646bb6b41717061/crates/goose/src/prompts/permission_judge.md) |
+| `system` | `raw` | [`crates/goose/src/prompts/session_name.md`](https://github.com/aaif-goose/goose/blob/b36eb94b2627949b741a07834646bb6b41717061/crates/goose/src/prompts/session_name.md) |
+| `system` | `raw` | [`crates/goose/src/prompts/subagent_system.md`](https://github.com/aaif-goose/goose/blob/b36eb94b2627949b741a07834646bb6b41717061/crates/goose/src/prompts/subagent_system.md) |
+| `system` | `raw` | [`crates/goose/src/prompts/system.md`](https://github.com/aaif-goose/goose/blob/b36eb94b2627949b741a07834646bb6b41717061/crates/goose/src/prompts/system.md) |
+| `system` | `raw` | [`crates/goose/src/prompts/tiny_model_system.md`](https://github.com/aaif-goose/goose/blob/b36eb94b2627949b741a07834646bb6b41717061/crates/goose/src/prompts/tiny_model_system.md) |
 
 ## Current coverage
 
 - Coverage: `supported`.
-- Pinned upstream version: `v1.62.0` at commit `12226d47d49606fae384e3e212c68f08ef862454`.
+- Pinned upstream version: `v1.63.0` at commit `b36eb94b2627949b741a07834646bb6b41717061`.
 - 仓库从 block/goose 迁移至 aaif-goose/goose；已跟随 canonical repository，保持原产品对应关系。
 - 工具注册和 MCP 上下文由执行期间组装。
 

@@ -2,8 +2,8 @@
   "agent": "pi",
   "coverage": "supported",
   "current": {
-    "default-branch": "default-branch:main:f489d8a1834f68466de56c85b30e927d6bcd6a0c:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3",
-    "release": "release:v1.9.0:1a6ac0bd5f435e21e35f1f9314ac24765664820d:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3"
+    "default-branch": "default-branch:main:545060c53ff0276f18e1a62da286643aa70cac86:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3",
+    "release": "release:v1.9.1:85d8aa1104042064da11f68c1f77cbd931dbb769:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3"
   },
   "last_error": null,
   "license": "MIT",
@@ -1845,6 +1845,86 @@
       "repository": "earendil-works/pi",
       "source_commit": "f489d8a1834f68466de56c85b30e927d6bcd6a0c",
       "source_committed_at": "2026-12-10T15:00:22Z",
+      "source_ref": "main",
+      "upstream_version": null
+    },
+    {
+      "adapter_sha256": "9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1",
+      "changes": {
+        "added": [],
+        "changed": [],
+        "moved": [
+          {
+            "after": "packages/coding-agent/src/core/system-prompt.ts",
+            "archive_path": "agents/pi/system/system-prompt-f25521108794__default__v1.9.1__85d8aa110404__20261211T160658Z.md",
+            "before": "packages/coding-agent/src/core/system-prompt.ts"
+          }
+        ],
+        "removed": []
+      },
+      "entries": [
+        {
+          "archive_path": "agents/pi/system/system-prompt-f25521108794__default__v1.9.1__85d8aa110404__20261211T160658Z.md",
+          "content_sha256": "52b86ec55caba7168f91b679de867d700924bf2641d661550566408fd6a59e48",
+          "module": "system",
+          "prompt_id": "system-prompt-f25521108794",
+          "source_lines": [
+            175,
+            175
+          ],
+          "source_path": "packages/coding-agent/src/core/system-prompt.ts",
+          "source_permalink": "https://github.com/earendil-works/pi/blob/85d8aa1104042064da11f68c1f77cbd931dbb769/packages/coding-agent/src/core/system-prompt.ts#L175-L175",
+          "source_symbol": "promptSections.29",
+          "variant": "default"
+        }
+      ],
+      "extractor_version": "1.0.3",
+      "id": "release:v1.9.1:85d8aa1104042064da11f68c1f77cbd931dbb769:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3",
+      "license": "MIT",
+      "observed_at": "2026-12-11T16:06:58Z",
+      "package_version": null,
+      "ref_kind": "release",
+      "release_published_at": "2026-12-10T21:52:39Z",
+      "repository": "earendil-works/pi",
+      "source_commit": "85d8aa1104042064da11f68c1f77cbd931dbb769",
+      "source_committed_at": "2026-12-10T21:19:27Z",
+      "source_ref": "v1.9.1",
+      "upstream_version": "v1.9.1"
+    },
+    {
+      "adapter_sha256": "9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1",
+      "changes": {
+        "added": [],
+        "changed": [],
+        "moved": [],
+        "removed": []
+      },
+      "entries": [
+        {
+          "archive_path": "agents/pi/system/system-prompt-f25521108794__default__untagged__545060c53ff0__20261211T160658Z.md",
+          "content_sha256": "52b86ec55caba7168f91b679de867d700924bf2641d661550566408fd6a59e48",
+          "module": "system",
+          "prompt_id": "system-prompt-f25521108794",
+          "source_lines": [
+            175,
+            175
+          ],
+          "source_path": "packages/coding-agent/src/core/system-prompt.ts",
+          "source_permalink": "https://github.com/earendil-works/pi/blob/545060c53ff0276f18e1a62da286643aa70cac86/packages/coding-agent/src/core/system-prompt.ts#L175-L175",
+          "source_symbol": "promptSections.29",
+          "variant": "default"
+        }
+      ],
+      "extractor_version": "1.0.3",
+      "id": "default-branch:main:545060c53ff0276f18e1a62da286643aa70cac86:9bf5c4f15061add0c91ab399795ec450252ba3ef05b098a78c744d299c5ad4f1:1.0.3",
+      "license": "MIT",
+      "observed_at": "2026-12-11T16:06:58Z",
+      "package_version": null,
+      "ref_kind": "default-branch",
+      "release_published_at": null,
+      "repository": "earendil-works/pi",
+      "source_commit": "545060c53ff0276f18e1a62da286643aa70cac86",
+      "source_committed_at": "2026-12-11T15:24:19Z",
       "source_ref": "main",
       "upstream_version": null
     }
