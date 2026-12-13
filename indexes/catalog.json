@@ -52,7 +52,7 @@
     },
     {
       "agent": "claude-code",
-      "commit": "ec74d79ab9a5dac3a50308dcb56ba69edcea78f1",
+      "commit": "2c55fe5e315d38e9e8c85c6858621949471dbddf",
       "prompts": 0,
       "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
       "ref": "main",
@@ -327,7 +327,7 @@
     },
     {
       "agent": "cline",
-      "commit": "e75f316da78292d15add2865b89eec8503f24b55",
+      "commit": "df56020eed56a6f375e39f04746968d41d0b4df6",
       "prompts": 2,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -367,7 +367,7 @@
     },
     {
       "agent": "codex",
-      "commit": "640a5d9e2442628656617620ff45059c2c2aacc2",
+      "commit": "a7bb0088b71ee078364f8c5a94bfb3596878019d",
       "prompts": 182,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -516,6 +516,16 @@
       "version": "rust-v0.177.3"
     },
     {
+      "agent": "codex",
+      "commit": "50c90d2e9294930c2a5ee77eb106498f1e2a096e",
+      "prompts": 182,
+      "ref": "rust-v0.177.4",
+      "ref_kind": "release",
+      "repository": "openai/codex",
+      "status": "partial",
+      "version": "rust-v0.177.4"
+    },
+    {
       "agent": "cognee",
       "commit": "21d8e0fc61713c499afe37b37310a8527a9de000",
       "prompts": 78,
@@ -647,7 +657,7 @@
     },
     {
       "agent": "gemini-cli",
-      "commit": "2ecf9dce45c43d3277b417a482ec70965cc66203",
+      "commit": "1ae374fd57f77d95d0860c506b7e0c235cc0e085",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -897,7 +907,7 @@
     },
     {
       "agent": "hermes",
-      "commit": "386e0a799abc1f174f196ea89913ddf144875091",
+      "commit": "2681b36c667d0eb16e310c6d1b06b783a37fb0c9",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -997,7 +1007,7 @@
     },
     {
       "agent": "kilocode",
-      "commit": "f85ed2ca89d57a55a1e0a5f18d9bcdd9a7d2ec8e",
+      "commit": "a360e0ee2a86c9bfab2aa46565dfe7e2571c75a1",
       "prompts": 0,
       "reason": "已核对稳定版本中 core 的 prompt.ts 仅导出上游 schema，instruction-context.ts 仅定义上下文数据结构；当前仓库未找到可归属于 Kilo 的静态模型提示词模板，因此只记录版本、提交与来源。",
       "ref": "main",
@@ -1073,7 +1083,7 @@
     },
     {
       "agent": "letta-code",
-      "commit": "1106798f7eeb3a6672d96341921c0bad6cfb10ef",
+      "commit": "1c67902208f17ddf23f78106b936e353a30b6a85",
       "prompts": 10,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1413,7 +1423,7 @@
     },
     {
       "agent": "opencode",
-      "commit": "c542d43e5a345dab54128787c1b1b706686704b4",
+      "commit": "7dbc73f1bbcdc324752fe4385b1b276af08f577e",
       "prompts": 9,
       "ref": "dev",
       "ref_kind": "default-branch",
@@ -1593,7 +1603,7 @@
     },
     {
       "agent": "openhands",
-      "commit": "09115bcf248786797ef8182d69d863caacf8dc04",
+      "commit": "f6981870a2d10487edd3b577fca6a5f3cb69dd5f",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1732,6 +1742,16 @@
       "version": "v1.68.0"
     },
     {
+      "agent": "openhands",
+      "commit": "fc1719954702f65c97f9eb8d36fc93f5d3b88e57",
+      "prompts": 7,
+      "ref": "v1.69.0",
+      "ref_kind": "release",
+      "repository": "OpenHands/software-agent-sdk",
+      "status": "supported",
+      "version": "v1.69.0"
+    },
+    {
       "agent": "openviking",
       "commit": "435740bffe4c27b4a76979998ab3002d1047f475",
       "prompts": 4,
@@ -1763,7 +1783,7 @@
     },
     {
       "agent": "pi",
-      "commit": "fce7bcd3e38408a2b55087c4986b96a1671184f7",
+      "commit": "0a9f76fd260b81d24628d2d62ead3216b653794a",
       "prompts": 1,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1883,7 +1903,7 @@
     },
     {
       "agent": "qwen-code",
-      "commit": "d5f4526e63c2181d6d8149b5e394a27736626f7b",
+      "commit": "27959af88f03edd2064820cbd849e7a67f03768e",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
