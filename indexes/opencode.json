@@ -2,7 +2,7 @@
   "agent": "opencode",
   "coverage": "supported",
   "current": {
-    "default-branch": "default-branch:dev:ba0ee83b7db7f42bc10faafbe46479f1ff80b31b:1b8f9e1d339ae4af1d73719894cc93191e2040eb12d15692b3a5abacca0c27dc:1.0.3",
+    "default-branch": "default-branch:dev:e3497250a2ca4470e0e254ab1aa78905d7db7a69:1b8f9e1d339ae4af1d73719894cc93191e2040eb12d15692b3a5abacca0c27dc:1.0.3",
     "release": "release:v2.5.1:d98c6c183c72d0f9aa66108721b2a27c04936df2:1b8f9e1d339ae4af1d73719894cc93191e2040eb12d15692b3a5abacca0c27dc:1.0.3"
   },
   "last_error": null,
@@ -7639,6 +7639,169 @@
       "repository": "anomalyco/opencode",
       "source_commit": "ba0ee83b7db7f42bc10faafbe46479f1ff80b31b",
       "source_committed_at": "2026-12-16T12:06:09Z",
+      "source_ref": "dev",
+      "upstream_version": null
+    },
+    {
+      "adapter_sha256": "1b8f9e1d339ae4af1d73719894cc93191e2040eb12d15692b3a5abacca0c27dc",
+      "changes": {
+        "added": [],
+        "changed": [],
+        "moved": [],
+        "removed": []
+      },
+      "entries": [
+        {
+          "archive_path": "agents/opencode/system/anthropic-22b9562d0efd__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "0ae1276d0af9abb456a0f96409b32beb1b081227db7a3d0f236f919e4fd29bac",
+          "module": "system",
+          "prompt_id": "anthropic-22b9562d0efd",
+          "source_lines": [
+            1,
+            2
+          ],
+          "source_path": "packages/core/src/plugin/system-prompt/anthropic.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/plugin/system-prompt/anthropic.txt#L1-L2",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/opencode/system/gpt-6.2-863827ae8135__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "588a5779ffa497244f2598fdec12b7e2718017a3dcf7c7beb47fa785fcae9981",
+          "module": "system",
+          "prompt_id": "gpt-6.2-863827ae8135",
+          "source_lines": [
+            1,
+            71
+          ],
+          "source_path": "packages/core/src/plugin/system-prompt/gpt-6.2.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/plugin/system-prompt/gpt-6.2.txt#L1-L71",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/opencode/system/gpt-astra-6.3-155af751d3bf__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "0c3a5b23f76db8e9e5150999a264aaf1ac2a8ee2eab879babb56d094a5129169",
+          "module": "system",
+          "prompt_id": "gpt-astra-6.3-155af751d3bf",
+          "source_lines": [
+            1,
+            67
+          ],
+          "source_path": "packages/core/src/plugin/system-prompt/gpt-astra-6.3.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/plugin/system-prompt/gpt-astra-6.3.txt#L1-L67",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/opencode/system/gpt-astra-edf896414733__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "34c34b46183760cd5b9c6623b7c4c7ae92fca8f1a1ed03077f505ab388ccff61",
+          "module": "system",
+          "prompt_id": "gpt-astra-edf896414733",
+          "source_lines": [
+            1,
+            46
+          ],
+          "source_path": "packages/core/src/plugin/system-prompt/gpt-astra.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/plugin/system-prompt/gpt-astra.txt#L1-L46",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/opencode/system/gpt-bac31bbd59e5__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "f6b074590c9afb4df350076a6e2019145b1a865a189ccee47da6461cdb8d024d",
+          "module": "system",
+          "prompt_id": "gpt-bac31bbd59e5",
+          "source_lines": [
+            1,
+            40
+          ],
+          "source_path": "packages/core/src/plugin/system-prompt/gpt.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/plugin/system-prompt/gpt.txt#L1-L40",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/opencode/system/kimi-59cf5acfd0de__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "5e591fb680a81538180898a811c48cce0e4159817cffc3d77fb2f10bcbdff687",
+          "module": "system",
+          "prompt_id": "kimi-59cf5acfd0de",
+          "source_lines": [
+            1,
+            1
+          ],
+          "source_path": "packages/core/src/plugin/system-prompt/kimi.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/plugin/system-prompt/kimi.txt#L1-L1",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/opencode/system/meta-ember-c604b0144972__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "9a8a5d286614e74be02a7b26b092f6ba27653f80ab18c971cad126518f5bd4b0",
+          "module": "system",
+          "prompt_id": "meta-ember-c604b0144972",
+          "source_lines": [
+            1,
+            7
+          ],
+          "source_path": "packages/core/src/plugin/system-prompt/meta-ember.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/plugin/system-prompt/meta-ember.txt#L1-L7",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/opencode/system/meta-c0ae9acf0b43__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "6fbab4173ccc5848b74afbb8afdfe65f69e2bbee4723e594ff8c1b2b8e8b5f75",
+          "module": "system",
+          "prompt_id": "meta-c0ae9acf0b43",
+          "source_lines": [
+            1,
+            26
+          ],
+          "source_path": "packages/core/src/plugin/system-prompt/meta.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/plugin/system-prompt/meta.txt#L1-L26",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/opencode/system/trinity-0fd4509dbda5__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "61aa4c6be09e31e0c39da7ed70194c06f0009bc785eddfc105a47c6b9ad9c9b4",
+          "module": "system",
+          "prompt_id": "trinity-0fd4509dbda5",
+          "source_lines": [
+            1,
+            98
+          ],
+          "source_path": "packages/core/src/plugin/system-prompt/trinity.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/plugin/system-prompt/trinity.txt#L1-L98",
+          "source_symbol": "document",
+          "variant": "default"
+        },
+        {
+          "archive_path": "agents/opencode/system/system-6ad22792b359__default__untagged__e3497250a2ca__20261217T065431Z.md",
+          "content_sha256": "c81a8ee5b7da92f8837a885e7af3b713bc59f2c5ee2bfd5d3ccf39bea94b5da4",
+          "module": "system",
+          "prompt_id": "system-6ad22792b359",
+          "source_lines": [
+            1,
+            16
+          ],
+          "source_path": "packages/core/src/session/runner/prompt/system.txt",
+          "source_permalink": "https://github.com/anomalyco/opencode/blob/e3497250a2ca4470e0e254ab1aa78905d7db7a69/packages/core/src/session/runner/prompt/system.txt#L1-L16",
+          "source_symbol": "document",
+          "variant": "default"
+        }
+      ],
+      "extractor_version": "1.0.3",
+      "id": "default-branch:dev:e3497250a2ca4470e0e254ab1aa78905d7db7a69:1b8f9e1d339ae4af1d73719894cc93191e2040eb12d15692b3a5abacca0c27dc:1.0.3",
+      "license": "MIT",
+      "observed_at": "2026-12-17T06:54:31Z",
+      "package_version": null,
+      "ref_kind": "default-branch",
+      "release_published_at": null,
+      "repository": "anomalyco/opencode",
+      "source_commit": "e3497250a2ca4470e0e254ab1aa78905d7db7a69",
+      "source_committed_at": "2026-12-17T06:42:50Z",
       "source_ref": "dev",
       "upstream_version": null
     }

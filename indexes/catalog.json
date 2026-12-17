@@ -52,7 +52,7 @@
     },
     {
       "agent": "claude-code",
-      "commit": "6db6a63d593b8ec418e01b68639f16b63ca2f21c",
+      "commit": "6ddcb4a94cd8e65f335fa2f595f687e28b5d2922",
       "prompts": 0,
       "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
       "ref": "main",
@@ -348,8 +348,19 @@
       "version": "v2.1.348"
     },
     {
+      "agent": "claude-code",
+      "commit": "f137c10a150190fd550ee3c79f04e5e9dbbb3976",
+      "prompts": 0,
+      "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
+      "ref": "v2.1.351",
+      "ref_kind": "release",
+      "repository": "anthropics/claude-code",
+      "status": "unavailable",
+      "version": "v2.1.351"
+    },
+    {
       "agent": "cline",
-      "commit": "df56020eed56a6f375e39f04746968d41d0b4df6",
+      "commit": "9989d14323e87ca176c90916100e9437751b9129",
       "prompts": 2,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -388,8 +399,18 @@
       "version": "v4.1.28"
     },
     {
+      "agent": "cline",
+      "commit": "9989d14323e87ca176c90916100e9437751b9129",
+      "prompts": 2,
+      "ref": "v4.1.30",
+      "ref_kind": "release",
+      "repository": "cline/cline",
+      "status": "partial",
+      "version": "v4.1.30"
+    },
+    {
       "agent": "codex",
-      "commit": "3cf6869a2481f1e9cad04a09dfeea3861f29df11",
+      "commit": "e60b55735945164ca1680d3c9d94c7ed8fdce86b",
       "prompts": 182,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -559,7 +580,7 @@
     },
     {
       "agent": "cognee",
-      "commit": "b9629a8f6235621b11744899ea7699dc4154986b",
+      "commit": "8754cb17410b89b58ff6ce70dd7d04664130fca5",
       "prompts": 82,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -648,6 +669,16 @@
       "version": "v1.6.14"
     },
     {
+      "agent": "cognee",
+      "commit": "8754cb17410b89b58ff6ce70dd7d04664130fca5",
+      "prompts": 82,
+      "ref": "v1.6.15",
+      "ref_kind": "release",
+      "repository": "topoteretes/cognee",
+      "status": "supported",
+      "version": "v1.6.15"
+    },
+    {
       "agent": "continue",
       "commit": "5522c6f44ca0ac3528b37244818fbfa39b5af470",
       "prompts": 2,
@@ -709,7 +740,7 @@
     },
     {
       "agent": "gemini-cli",
-      "commit": "35d7eb307023e641a2b744feb4f4f1d6f6ec91ea",
+      "commit": "34a994f4e4b4017ff3682df2a6da949073b3cbea",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -819,7 +850,7 @@
     },
     {
       "agent": "goose",
-      "commit": "aef2817a3b4c8262d8eac9ccd93948bebc571a88",
+      "commit": "1d70427b01325493cdbd074a3c1bb4a9e8ac3a24",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -968,8 +999,18 @@
       "version": "v0.32.1"
     },
     {
+      "agent": "graphiti",
+      "commit": "7a8efd5b27a24be9f9e9201568b7d3a09a67a6bf",
+      "prompts": 12,
+      "ref": "v1.0.0",
+      "ref_kind": "release",
+      "repository": "getzep/graphiti",
+      "status": "supported",
+      "version": "v1.0.0"
+    },
+    {
       "agent": "hermes",
-      "commit": "c9275faaf9c33fcfcba3928d177b7b2cf5756705",
+      "commit": "54a347fcab769fb9cceead5b74d9748c1b68d798",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -989,7 +1030,7 @@
     },
     {
       "agent": "hindsight",
-      "commit": "39803fb540f41e2ce3d6dde674acdf6329b504eb",
+      "commit": "c48e03cb5a40892b520a85688cea0569a357c4c8",
       "prompts": 77,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1069,7 +1110,7 @@
     },
     {
       "agent": "kilocode",
-      "commit": "21a1e76b90458d8a14e02e778eb1ce51fedf09a6",
+      "commit": "fe45e1cb18804906704f5142f48de8069c7cab5e",
       "prompts": 0,
       "reason": "已核对稳定版本中 core 的 prompt.ts 仅导出上游 schema，instruction-context.ts 仅定义上下文数据结构；当前仓库未找到可归属于 Kilo 的静态模型提示词模板，因此只记录版本、提交与来源。",
       "ref": "main",
@@ -1156,7 +1197,7 @@
     },
     {
       "agent": "letta-code",
-      "commit": "86cedd7f68e9d6e2d7ec4cf448e38f08ac8afce1",
+      "commit": "a8565e61cb1d898aaf8140c194dce697049b9b65",
       "prompts": 10,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1516,7 +1557,7 @@
     },
     {
       "agent": "opencode",
-      "commit": "ba0ee83b7db7f42bc10faafbe46479f1ff80b31b",
+      "commit": "e3497250a2ca4470e0e254ab1aa78905d7db7a69",
       "prompts": 10,
       "ref": "dev",
       "ref_kind": "default-branch",
@@ -1696,7 +1737,7 @@
     },
     {
       "agent": "openhands",
-      "commit": "e148d894c9794f475cdb016a100699559c43e7d4",
+      "commit": "172089cc49fd15788d2dd748340996392a466135",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1855,8 +1896,18 @@
       "version": "v1.71.1"
     },
     {
+      "agent": "openhands",
+      "commit": "90a8a717588c938855183e1583d4f2c7fdef4935",
+      "prompts": 7,
+      "ref": "v1.72.0",
+      "ref_kind": "release",
+      "repository": "OpenHands/software-agent-sdk",
+      "status": "supported",
+      "version": "v1.72.0"
+    },
+    {
       "agent": "openviking",
-      "commit": "cd73dac31f6153a2f5d8ca12e1c6cef25b616a28",
+      "commit": "5c3324f9bd5ba86b7e3160ace9f7c80c6687df53",
       "prompts": 4,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1886,7 +1937,7 @@
     },
     {
       "agent": "pi",
-      "commit": "f1b8affec485473d7e2ce7529d72146ba56ad9c4",
+      "commit": "1c6ed5be5913b47926578a197c954a18c5e8f114",
       "prompts": 1,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2006,7 +2057,7 @@
     },
     {
       "agent": "qwen-code",
-      "commit": "f783b1fc5d00f197320af74ffb405f39baff4612",
+      "commit": "9b9939584727eb98f8040d81add89ae76981120e",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
