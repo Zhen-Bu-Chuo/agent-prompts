@@ -52,7 +52,7 @@
     },
     {
       "agent": "claude-code",
-      "commit": "2e0468c387578a14e6f5facb759beb661cccb7cb",
+      "commit": "1f121d9cf2ba4c044b5376c8e062e8bc9fa6ac74",
       "prompts": 0,
       "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
       "ref": "main",
@@ -432,7 +432,7 @@
     },
     {
       "agent": "codex",
-      "commit": "1d85c8498f0ec53d9ecc61c38b000ac4c001e604",
+      "commit": "c97bbfb31ff9580524d3d2f6441fe7e51f94825f",
       "prompts": 182,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1092,7 +1092,7 @@
     },
     {
       "agent": "hermes",
-      "commit": "1a58f0916756f0d91688f363e3fba24e8f45ae8e",
+      "commit": "6a19426ffc3a79ec280827cba00b6e618fc52d2b",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1202,7 +1202,7 @@
     },
     {
       "agent": "kilocode",
-      "commit": "fffab4415721e346d5668a06e4a05afad8a09c67",
+      "commit": "f5ef1d1cb4cfd26b8cfbf37f31e10a9691a31913",
       "prompts": 0,
       "reason": "已核对稳定版本中 core 的 prompt.ts 仅导出上游 schema，instruction-context.ts 仅定义上下文数据结构；当前仓库未找到可归属于 Kilo 的静态模型提示词模板，因此只记录版本、提交与来源。",
       "ref": "main",
@@ -1300,7 +1300,7 @@
     },
     {
       "agent": "letta-code",
-      "commit": "d107e9574d0499f7c2f960df3224ffc1a003c3df",
+      "commit": "435f715b1728defb851b8384dbdab03c35c3b7bb",
       "prompts": 10,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1690,7 +1690,7 @@
     },
     {
       "agent": "opencode",
-      "commit": "22aa6e7bd075d56115fac1ccb9a16b59503378ea",
+      "commit": "03a30c32444674a1925b9862bef950700b603a0f",
       "prompts": 10,
       "ref": "dev",
       "ref_kind": "default-branch",
@@ -1869,8 +1869,18 @@
       "version": "v2.6.5"
     },
     {
+      "agent": "opencode",
+      "commit": "bd15a6c20e7fc1af357e209f5627f184e644c40c",
+      "prompts": 10,
+      "ref": "v2.6.6",
+      "ref_kind": "release",
+      "repository": "anomalyco/opencode",
+      "status": "supported",
+      "version": "v2.6.6"
+    },
+    {
       "agent": "openevolve",
-      "commit": "96550a8c5d567ae074842db13bcab5c59ef30b80",
+      "commit": "4803109dc02f1521450fc4ef30cfd8a4f270c782",
       "prompts": 13,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1900,7 +1910,7 @@
     },
     {
       "agent": "openhands",
-      "commit": "e677905b39d15d3a112caa5f046aa98a39c72a1a",
+      "commit": "63e73d8d4e7512a898eae1ade6e19fb66251e717",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2080,7 +2090,7 @@
     },
     {
       "agent": "openviking",
-      "commit": "4a94e6f37ec219e4128255c1f3304c2474f19047",
+      "commit": "695949ef5aedc909b4ed32d3c36b3d756ed13de2",
       "prompts": 4,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2110,7 +2120,7 @@
     },
     {
       "agent": "pi",
-      "commit": "ce1f693dcecf4aa61f33a546314de068d87da416",
+      "commit": "8c9aa787aa4c4f57491f692a10b56f9bd355732b",
       "prompts": 1,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2230,7 +2240,7 @@
     },
     {
       "agent": "qwen-code",
-      "commit": "9566a545f8ca8907d91ba8cbe20467b2f01dc913",
+      "commit": "6e4c094404fae876e0c1b5e8d8b50545a2f3256d",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
