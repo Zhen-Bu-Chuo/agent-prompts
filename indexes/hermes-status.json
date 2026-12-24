@@ -1,0 +1,8 @@
+{
+  "agent": "hermes",
+  "last_error": {
+    "first_observed_at": "2026-12-24T07:03:59Z",
+    "message": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  "repository": "NousResearch/hermes-agent"
+}
