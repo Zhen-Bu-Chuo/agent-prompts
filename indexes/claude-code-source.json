@@ -1,8 +1,8 @@
 {
   "agent": "claude-code",
-  "collected_at": "2026-12-25T07:25:53Z",
+  "collected_at": "2026-12-26T06:59:34Z",
   "license": null,
-  "license_permalink": "https://github.com/anthropics/claude-code/blob/49394378c5431239292cd9091db22e319cd18b45/LICENSE.md",
+  "license_permalink": "https://github.com/anthropics/claude-code/blob/12922d7e5f82e34763a16a680690f654dc9ac214/LICENSE.md",
   "limitations": [
     "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source."
   ],
@@ -10,8 +10,8 @@
   "ref_kind": "default-branch",
   "release_published_at": null,
   "repository": "anthropics/claude-code",
-  "source_commit": "49394378c5431239292cd9091db22e319cd18b45",
-  "source_committed_at": "2026-12-25T04:34:42Z",
+  "source_commit": "12922d7e5f82e34763a16a680690f654dc9ac214",
+  "source_committed_at": "2026-12-25T23:15:41Z",
   "source_path": "LICENSE.md",
   "source_ref": "main",
   "upstream_version": null

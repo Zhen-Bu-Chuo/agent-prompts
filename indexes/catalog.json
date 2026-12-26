@@ -52,7 +52,7 @@
     },
     {
       "agent": "claude-code",
-      "commit": "49394378c5431239292cd9091db22e319cd18b45",
+      "commit": "12922d7e5f82e34763a16a680690f654dc9ac214",
       "prompts": 0,
       "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
       "ref": "main",
@@ -1155,7 +1155,7 @@
     },
     {
       "agent": "hermes",
-      "commit": "2b3c112b2df8463b91800a2376415b6ee4eb5838",
+      "commit": "fa0f875fe45618a224f0d054f6bc36d11fd7a989",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1405,7 +1405,7 @@
     },
     {
       "agent": "letta-code",
-      "commit": "9c4e6183070fceca94b12008d170bab47823ef87",
+      "commit": "46ff75dc84ce5bc211a2df652c7062db48d93c90",
       "prompts": 10,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1804,6 +1804,16 @@
       "version": "v0.34.121"
     },
     {
+      "agent": "letta-code",
+      "commit": "46ff75dc84ce5bc211a2df652c7062db48d93c90",
+      "prompts": 10,
+      "ref": "v0.34.122",
+      "ref_kind": "release",
+      "repository": "letta-ai/letta-code",
+      "status": "supported",
+      "version": "v0.34.122"
+    },
+    {
       "agent": "mem0",
       "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
       "prompts": 9,
@@ -1835,8 +1845,8 @@
     },
     {
       "agent": "opencode",
-      "commit": "16cf4bee32b7d609fbd7e6116464d10e2fff60dc",
-      "prompts": 10,
+      "commit": "d5ff58d5cd2b14b7208761a1ce52c7397d0264b3",
+      "prompts": 9,
       "ref": "dev",
       "ref_kind": "default-branch",
       "repository": "anomalyco/opencode",
@@ -2035,7 +2045,7 @@
     },
     {
       "agent": "openevolve",
-      "commit": "860deb136900a4b335a2857a90030627cd69304b",
+      "commit": "f5404bcaf2cf1ecde54c87e35af98ed3b2ee63db",
       "prompts": 14,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2064,8 +2074,18 @@
       "version": "v0.4.1"
     },
     {
+      "agent": "openevolve",
+      "commit": "79998ef3497a1c24c8bfea2007cb8cb286992477",
+      "prompts": 14,
+      "ref": "v0.4.2",
+      "ref_kind": "release",
+      "repository": "algorithmicsuperintelligence/openevolve",
+      "status": "supported",
+      "version": "v0.4.2"
+    },
+    {
       "agent": "openhands",
-      "commit": "df7804f960c1dabe93f348cddba7cdeaf7c2c775",
+      "commit": "a0ff958f9174a54133fcf6d9684913f7809cb5cf",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2245,7 +2265,7 @@
     },
     {
       "agent": "openviking",
-      "commit": "7f4648114829a26d6a51a513e3c4f7f46db79e44",
+      "commit": "cfd88760bfde7248e5dfa793d04def8ad1d5d79e",
       "prompts": 4,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2275,7 +2295,7 @@
     },
     {
       "agent": "pi",
-      "commit": "cd9c7cd4bcb93a318d99a7d6e2ccc9cea3aac6c7",
+      "commit": "99807607b652a36197568751315ed14405b5c9d4",
       "prompts": 1,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2404,8 +2424,18 @@
       "version": "v1.11.0"
     },
     {
+      "agent": "pi",
+      "commit": "145f6b3a1f9239e82e587ad60a17290227ae1b55",
+      "prompts": 1,
+      "ref": "v1.12.0",
+      "ref_kind": "release",
+      "repository": "earendil-works/pi",
+      "status": "supported",
+      "version": "v1.12.0"
+    },
+    {
       "agent": "qwen-code",
-      "commit": "0822ae4e22bf29ca7dcbdf41fae935a6d5dbc3fc",
+      "commit": "d198001c217a5847014a6591c5bc10c0f0c57630",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
