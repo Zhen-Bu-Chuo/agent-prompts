@@ -52,7 +52,7 @@
     },
     {
       "agent": "claude-code",
-      "commit": "83819c4d3b6d1bb188b5056a7e06dd41c49e0fdf",
+      "commit": "08bd28b3ed83384be527538d2451e99cdc5db250",
       "prompts": 0,
       "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
       "ref": "main",
@@ -465,7 +465,7 @@
     },
     {
       "agent": "codex",
-      "commit": "8eb11e410dab255ba2cb9ab4545b73e4805a3e1a",
+      "commit": "cfbdbdcc4a6308425c91e70d30fca332f1bdd530",
       "prompts": 182,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -655,7 +655,7 @@
     },
     {
       "agent": "cognee",
-      "commit": "8cbd05c2780a4855a10419054de1f81e15f8f3a1",
+      "commit": "847de5bcbb5371ed49cb460c3308b83f1a28ba8a",
       "prompts": 82,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -792,6 +792,16 @@
       "repository": "topoteretes/cognee",
       "status": "supported",
       "version": "v1.6.19"
+    },
+    {
+      "agent": "cognee",
+      "commit": "847de5bcbb5371ed49cb460c3308b83f1a28ba8a",
+      "prompts": 82,
+      "ref": "v1.6.21",
+      "ref_kind": "release",
+      "repository": "topoteretes/cognee",
+      "status": "supported",
+      "version": "v1.6.21"
     },
     {
       "agent": "continue",
@@ -1105,7 +1115,7 @@
     },
     {
       "agent": "graphiti",
-      "commit": "e1ccaabb1f5e08929f885ec1a41fa9310b3fbbd2",
+      "commit": "dddb835bc26cfe84eec5d9e83816bf904bf06f68",
       "prompts": 12,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1155,7 +1165,7 @@
     },
     {
       "agent": "hermes",
-      "commit": "baf8635867a175a81fb797b69819c73993bac9eb",
+      "commit": "a40e9ee7073ab98bda8de6f5a5079a1c84bc0518",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1175,7 +1185,7 @@
     },
     {
       "agent": "hindsight",
-      "commit": "fc7ea87f381ddba852e4038da6d8fb1539415ec7",
+      "commit": "f96517530ee95852d5a47dcee320c6f61d1c493a",
       "prompts": 77,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1285,7 +1295,7 @@
     },
     {
       "agent": "kilocode",
-      "commit": "330f3ba8146dfaa05e0887b8e2c8205690839c1f",
+      "commit": "2778d774631cde17a72e335575750ff669c2deff",
       "prompts": 0,
       "reason": "已核对稳定版本中 core 的 prompt.ts 仅导出上游 schema，instruction-context.ts 仅定义上下文数据结构；当前仓库未找到可归属于 Kilo 的静态模型提示词模板，因此只记录版本、提交与来源。",
       "ref": "main",
@@ -1405,7 +1415,7 @@
     },
     {
       "agent": "letta-code",
-      "commit": "891a7d33fb77e92797e7aa997eed021ebc250cae",
+      "commit": "d9219f0e84e1dc3473c92d8b74fcca8df069d5ae",
       "prompts": 10,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1834,6 +1844,16 @@
       "version": "v0.34.127"
     },
     {
+      "agent": "letta-code",
+      "commit": "d9219f0e84e1dc3473c92d8b74fcca8df069d5ae",
+      "prompts": 10,
+      "ref": "v0.34.128",
+      "ref_kind": "release",
+      "repository": "letta-ai/letta-code",
+      "status": "supported",
+      "version": "v0.34.128"
+    },
+    {
       "agent": "mem0",
       "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
       "prompts": 9,
@@ -1865,7 +1885,7 @@
     },
     {
       "agent": "opencode",
-      "commit": "961ed69beb802a2cae9b822356d9bd478b780f9a",
+      "commit": "c4660c3e6dbc4e361ea0c4d53dab429c57dfea62",
       "prompts": 9,
       "ref": "dev",
       "ref_kind": "default-branch",
@@ -2105,7 +2125,7 @@
     },
     {
       "agent": "openhands",
-      "commit": "29b3f1b7f596732e7ef3c75aa9e08fbe6290df49",
+      "commit": "de083aaac0ffa744f25bca5ff09adcd10b892a57",
       "prompts": 7,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2285,7 +2305,7 @@
     },
     {
       "agent": "openviking",
-      "commit": "f5b5c9d0babe9184746e6e8bafc4cfe2ae81de12",
+      "commit": "a9a28a52904b4913527eda393d9ac9a0008b7ecc",
       "prompts": 4,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2455,7 +2475,7 @@
     },
     {
       "agent": "qwen-code",
-      "commit": "0ab28478dc12fea829369c1814e955968ab31fb1",
+      "commit": "2f239f91549f1588f67f4e13c69cdf3c4aac467b",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
