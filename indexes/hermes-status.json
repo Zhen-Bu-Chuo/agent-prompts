@@ -1,0 +1,8 @@
+{
+  "agent": "hermes",
+  "last_error": {
+    "first_observed_at": "2026-12-31T07:43:19Z",
+    "message": "RuntimeError: No complete prompt extraction for hermes; required rule results: [{\"pattern\": \"agent/memory_manager.py\", \"matched\": 0, \"fragments\": 0, \"error\": null, \"required\": true}]"
+  },
+  "repository": "NousResearch/hermes-agent"
+}
