@@ -52,7 +52,7 @@
     },
     {
       "agent": "claude-code",
-      "commit": "7fcd2e10cd586aede1a7ac1920927d3bb52e178c",
+      "commit": "d4c2149e65a3f91d8e270bdc7981359f825899bb",
       "prompts": 0,
       "reason": "Pinned official repository has no license grant for redistributing prompt strings; only repository/version metadata is stored.; Community-maintained third-party prompt extracts are not treated as official first-party source.",
       "ref": "main",
@@ -1115,7 +1115,7 @@
     },
     {
       "agent": "graphiti",
-      "commit": "58bebe3b60d4d4f12c291f92f0d7a8056ec0465e",
+      "commit": "2ec539c1098d5e293958d3ee0de1baed1bba6810",
       "prompts": 12,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1295,7 +1295,7 @@
     },
     {
       "agent": "kilocode",
-      "commit": "1cd3cfdb898b1394961692c966045a58146bf79a",
+      "commit": "5f14107ec5d8deffec9b922280d26a0de6619dd3",
       "prompts": 0,
       "reason": "已核对稳定版本中 core 的 prompt.ts 仅导出上游 schema，instruction-context.ts 仅定义上下文数据结构；当前仓库未找到可归属于 Kilo 的静态模型提示词模板，因此只记录版本、提交与来源。",
       "ref": "main",
@@ -1393,6 +1393,17 @@
       "version": "v7.11.3"
     },
     {
+      "agent": "kilocode",
+      "commit": "5f14107ec5d8deffec9b922280d26a0de6619dd3",
+      "prompts": 0,
+      "reason": "已核对稳定版本中 core 的 prompt.ts 仅导出上游 schema，instruction-context.ts 仅定义上下文数据结构；当前仓库未找到可归属于 Kilo 的静态模型提示词模板，因此只记录版本、提交与来源。",
+      "ref": "v7.11.5",
+      "ref_kind": "release",
+      "repository": "Kilo-Org/kilocode",
+      "status": "unavailable",
+      "version": "v7.11.5"
+    },
+    {
       "agent": "langmem",
       "commit": "fe6d15e70d8bb0747683be4ac251f7841d8fafad",
       "prompts": 11,
@@ -1415,7 +1426,7 @@
     },
     {
       "agent": "letta-code",
-      "commit": "16319126971828c78c88f1857b79cb730001b32f",
+      "commit": "fa719c82c46bf83aa1b07597980c7b85852ba244",
       "prompts": 10,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1884,8 +1895,18 @@
       "version": "v0.34.139"
     },
     {
+      "agent": "letta-code",
+      "commit": "fa719c82c46bf83aa1b07597980c7b85852ba244",
+      "prompts": 10,
+      "ref": "v0.34.145",
+      "ref_kind": "release",
+      "repository": "letta-ai/letta-code",
+      "status": "supported",
+      "version": "v0.34.145"
+    },
+    {
       "agent": "mem0",
-      "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
+      "commit": "2b62faba6575f8a100f380e42c2011c6121cbdef",
       "prompts": 9,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -1915,7 +1936,7 @@
     },
     {
       "agent": "opencode",
-      "commit": "d2ace48764099b08451ccb6ffb7840fbfb9f26e8",
+      "commit": "a3597c405f72955b290038ca480dde24548a4a44",
       "prompts": 9,
       "ref": "dev",
       "ref_kind": "default-branch",
@@ -2125,7 +2146,7 @@
     },
     {
       "agent": "openevolve",
-      "commit": "f864d3b9cf227cd770f218a7ab0f3462dc5a81c4",
+      "commit": "586e40ea43da6e98856d858a6e583d7d0106cc27",
       "prompts": 14,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2355,7 +2376,7 @@
     },
     {
       "agent": "openviking",
-      "commit": "03cee3e05654f78ce9711f202cb55783baf69969",
+      "commit": "b912aedeb7c414d583acf671989008c968ebc971",
       "prompts": 4,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2385,7 +2406,7 @@
     },
     {
       "agent": "pi",
-      "commit": "0bf1039d2114805fbbc88d9f5493b70205f55398",
+      "commit": "fb582c9f461a7b5711aff99d59de29aff4d0be96",
       "prompts": 1,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2525,7 +2546,7 @@
     },
     {
       "agent": "qwen-code",
-      "commit": "c213e113ff0157bf4e8c879ed6b86bff48a6261e",
+      "commit": "a214603040f58ab65367fc054de3e42376c882f1",
       "prompts": 24,
       "ref": "main",
       "ref_kind": "default-branch",
@@ -2565,7 +2586,7 @@
     },
     {
       "agent": "swe-agent",
-      "commit": "3ea751c087f32b16e039a2233dd6eefecef325d5",
+      "commit": "440b817f9a694305a0420b90f3171438ccea6a04",
       "prompts": 31,
       "ref": "main",
       "ref_kind": "default-branch",
